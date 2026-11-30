@@ -1,0 +1,6 @@
+# Cinco dias para dominar a demonstração
+1. **Segunda · Reproduzir (30 min).** Abra DEMO.html. Marque CH-041, filtre Expedição, marque CH-043 e baixe o resumo. Explique a uma pessoa por que há dois chamados no TXT se só um dos selecionados aparece na fila.
+2. **Terça · Regra de negócio (45 min).** Em src/queue.ts, acompanhe openQueue e handover. Desenhe o caminho de CH-045, que está encerrado. Inverta a ordem dos cliques e confira se a saída muda. Explique o critério de desempate.
+3. **Quarta · Estado no React (45 min).** Em main.tsx separe o que vem da interação (equipe, prioridade e IDs) do que é calculado (lista, contagem e texto). Como exercício local, monte o resumo a partir da lista filtrada. Reproduza a perda de CH-041, depois desfaça a mudança.
+4. **Quinta · Evidências (60 min).** Rode npm test e npm run build. Refaça DEMO.html com node scripts/offline.mjs e siga o README para rodar tests/browser.py. Abra o TXT em um editor, confira os IDs e tente selecionar o texto pelo teclado. Registre ambiente e resultado.
+5. **Sexta · Entrevista (30 min).** Apresente em 90 segundos: problema, dois cliques, troca de filtro, download e teste que detectaria perda de seleção. Explique o que falta para produção: dados compartilhados e revalidação de chamados encerrados enquanto outro atendente monta o resumo. Revise o texto do LinkedIn com suas próprias palavras.

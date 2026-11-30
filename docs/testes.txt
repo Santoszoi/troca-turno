@@ -1,0 +1,18 @@
+
+> troca-turno@1.0.0 test
+> node --experimental-strip-types --test tests/*.test.mjs
+
+✔ closed work never enters the queue (6.782579ms)
+✔ combines team and priority constraints (0.847665ms)
+✔ high priority first, then ID, independent of input order (0.200111ms)
+✔ selection survives a change of view (0.321103ms)
+✔ ignores unknown and closed selections (0.13301ms)
+✔ exports one entry per selected case with owner and next action (0.158188ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 147.012953
